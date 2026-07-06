@@ -1,0 +1,2 @@
+# -Sales-Analysis-Dashboard-Project-From-Raw-Data-to-Insights
+🚀 Sales Analysis Dashboard – From Raw Data to Insights Built an interactive Excel dashboard by cleaning data, defining KPIs, creating pivot tables, and designing dynamic visualizations. 📊 Key metrics include Sales, Orders, Customers, AOV, Shipping Cost, Discounts, and Return Rate—turning data into actionable business insights. #DataAnalytics 
